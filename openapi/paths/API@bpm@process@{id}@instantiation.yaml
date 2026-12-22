@@ -28,7 +28,7 @@ post:
     description: A JSON object matching process contract.
     required: true
   responses:
-    '201':
+    '200':
       description: Return the created process instance ID
       content:
         application/json:
@@ -46,7 +46,7 @@ post:
             allOf:
               - $ref: '../components/schemas/Error.yaml'
           example:
-            message: "USERNAME=walter.bates | Contract is not valid: "
+            message: "Error while validating expected inputs"
             exception: "class org.bonitasoft.engine.bpm.contract.ContractViolationException"
             explanations:
               - "Expected input [ticket_account] is missing"
